@@ -1,0 +1,22 @@
+# Python & sanal ortamlar
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# SQLite veritabanı ve yerel test CSV/logları
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE ve sistem dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
